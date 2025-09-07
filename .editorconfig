@@ -1,0 +1,4 @@
+﻿[*.cs]
+
+# IDE0066: Switch deyimini ifadeye dönüştür
+dotnet_diagnostic.IDE0066.severity = none
